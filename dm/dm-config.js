@@ -1,0 +1,1 @@
+window.DM_DEMO={"id":"services-04","name":"Evenkeel","niche":{"en":"Professional services","fr":"Services professionnels","ar":"الخدمات المهنية"},"whatsapp":"212644490110","home":"https://www.digital-motion.ma/{lang}/work/#demos"};
